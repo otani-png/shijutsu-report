@@ -17,3 +17,6 @@ node_modules/
 # 患者データのバックアップ（万一プロジェクト内に書き出した場合の事故防止）
 *.backup.json
 patient-data*.json
+
+# Claude Code 開発用設定（ローカル絶対パスを含むため公開しない）
+.claude/
